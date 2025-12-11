@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  --font-arial: Arial;
+  --drop-shadow-logo: 0 0 2em #646cffaa;
+  --drop-shadow-logo-tw: 0 0 2em #38bdf8aa;
+
+  --height-18: 4.5rem;
+
+  --color-transparent-white: rgba(255, 255, 255, 0.87);
+  --color-darkblue-500: #485769;
+  --color-darkblue-600: #37475a;
+  --color-darkblue-700: #232f3e;
+  --color-darkblue-900: #191e26;
+  --color-darkblue-950: #131a22;
+  --color-gold-100: #febd69;
+  --color-gold-200: #faa63a;
+  --color-orange-650: #e47911;
+  --color-yellow-350: #f0c14b;
+}
+
+@layer base {
+  html {
+    font-family: Arial;
+  }
+
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-gray-200, currentColor);
+  }
+}
+
+:root {
+  color-scheme: light;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+}
+
+.item-nav-mid {
+  @apply mr-4 rounded-xs border border-transparent px-2 py-1 hover:border-white;
+}
+
+.item-nav-bot {
+  @apply hover:border-orange-650 border-b-2 border-transparent px-3 py-1;
+}
+
+.item-nav-bot a,
+.item-sidebar a {
+  @apply hover:text-orange-650 text-black;
+}
+
+.item-nav-main-top a {
+  @apply hover:text-orange-650 border-r border-black px-1 text-blue-600 underline;
+}
+
+.btn-prime {
+  @apply bg-yellow-350 block h-12 w-full rounded border border-yellow-700 px-3 py-3 text-center text-sm text-black md:ml-10 md:flex md:h-8 md:w-auto md:items-center md:py-0 md:text-xs;
+}
